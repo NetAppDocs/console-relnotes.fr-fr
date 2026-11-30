@@ -692,4 +692,11 @@
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">Le panneau de droite d’un système Google Cloud NetApp Volumes vous permet de visualiser ses volumes et d’accéder au système depuis la NetApp Console.</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">26 novembre 2026</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Prise en charge de la protection des volumes hébergés dans la région Azure China North 3* : vous pouvez désormais sauvegarder les volumes ONTAP vers le stockage Azure Blob dans la région Azure China North 3 (21Vianet). Cette prise en charge s’applique à la fois à Cloud Volumes ONTAP et aux systèmes ONTAP sur site. Les régions Azure Commercial et Azure Government restent inchangées.</block>
+  <block id="07c9285469e0d412a015459c6b074028" category="paragraph">Ces améliorations permettent de créer des volumes.</block>
+  <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Créer un volume sur un pool de stockage Flex Unified</block>
+  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">Vous pouvez créer un volume dans un pool de stockage Ready Flex Unified ONTAP depuis l'explorateur de volumes. Cela vous permet de configurer le stockage sans utiliser l'interface de ligne de commande ONTAP ni l'API REST.</block>
+  <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">Choisissez soit l'accès aux fichiers, soit l'accès par blocs. L'accès par blocs n'est pas disponible si les grands volumes sont activés pour le pool de stockage.</block>
+  <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">La création du volume se poursuit même après avoir quitté la page. En cas d'échec, celui-ci est indiqué dans Tracker.</block>
+  <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">27 novembre 2026</block>
 </blocks>
