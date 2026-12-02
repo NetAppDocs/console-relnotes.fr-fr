@@ -7,6 +7,6 @@
 [[deprecation-notice-for-virtual-machine]]
 === Avis de dépréciation pour la machine virtuelle
 
-La fonctionnalité Virtual Machine sera abandonnée dans Digital Advisor en janvier 2027.
+947172fbf1812b374d2eb98557cca1c0
 
 Pour toute question ou pour partager des commentaires, mailto:ng-activeiq-feedback@netapp.com[contactez l'équipe Active IQ].
