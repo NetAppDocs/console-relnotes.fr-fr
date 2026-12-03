@@ -71,6 +71,14 @@ Pour plus de détails sur la protection des charges de travail Kubernetes, consu
 
 
 
+==== workloads Oracle Database pris en charge en disponibilité générale (GA)
+
+La prise en charge du workload Oracle Database n'est plus au statut Preview et est désormais généralement disponible (GA) dans NetApp Backup and Recovery.
+
+Pour plus de détails sur la protection des charges de travail Oracle Database, consultez https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-oracle-protect-overview.html["Découvrez comment protéger les charges de travail Oracle Database avec NetApp Backup and Recovery"^].
+
+
+
 [[disaster-recovery]]
 === Reprise après sinistre
 
@@ -1511,6 +1519,6 @@ Pour plus d'informations, consultez link:https://docs.netapp.com/us-en/data-serv
 
 ==== Avis de dépréciation pour la machine virtuelle
 
-La fonctionnalité de machine virtuelle sera supprimée de Digital Advisor en octobre 2026.
+La fonctionnalité Virtual Machine sera abandonnée dans Digital Advisor en janvier 2027.
 
 Pour toute question ou pour partager des commentaires, mailto:ng-activeiq-feedback@netapp.com[contactez l'équipe Active IQ].
