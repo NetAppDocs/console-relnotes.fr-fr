@@ -198,9 +198,9 @@ Les améliorations suivantes sont disponibles pour OCI NetApp Storage Service.
 
 Vous pouvez désormais créer une machine virtuelle de stockage pour un pool de stockage OCI NSS à partir de sa page de ressource dans Workload Factory, et ajouter, modifier et supprimer des balises de pool de stockage dans Inventory afin de vous aider à catégoriser vos ressources. Vous pouvez également augmenter manuellement la capacité de stockage SSD d’un pool de stockage lorsque l’utilisation dépasse votre seuil, ou la réduire pour économiser de l’argent lorsque vous n’avez plus besoin de cette capacité. Pour éviter de surveiller manuellement les inodes, vous pouvez laisser Workload Factory les gérer automatiquement.
 
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["Apprenez à créer une machine virtuelle de stockage"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["Découvrez comment gérer les balises du pool de stockage"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["Apprenez à gérer la capacité du pool de stockage et les inodes"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["Créer une machine virtuelle de stockage"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["Gérer les étiquettes du pool de stockage"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["Gérer la capacité du pool de stockage et les inodes"]
 
 
 
@@ -209,29 +209,23 @@ Vous pouvez désormais créer une machine virtuelle de stockage pour un pool de 
 
 Vous pouvez désormais créer et supprimer des volumes OCI NSS et consulter les détails des volumes depuis l’explorateur de volumes dans Workload Factory.
 
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html["Découvrez comment créer un volume"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html["Découvrez comment afficher les détails du volume"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html["Découvrez comment supprimer un volume"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html["Créer un volume"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html["Afficher les détails du volume"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html["Supprimer un volume"]
 
 
 
 
 ===== Gérer l'accès, les paramètres et la capacité des volumes OCI NSS
 
-Vous pouvez désormais gérer les paramètres suivants pour les volumes OCI NSS à partir de l’explorateur de volumes dans Workload Factory.
+Vous pouvez désormais gérer les paramètres suivants pour les volumes OCI NSS depuis Volumes Explorer dans Workload Factory.
 
-* *Paramètres du volume* : modifiez le workload, gérez les points de montage (chemins de jonction), modifiez les étiquettes de volume et activez ou désactivez l’efficacité du stockage.
-* *Capacité du volume* : augmentez ou diminuez la taille provisionnée d’un volume, ou activez l’extension automatique du volume pour étendre automatiquement le volume jusqu’à une taille maximale.
-* *Politique de hiérarchisation* : modifiez la politique de hiérarchisation qui déplace les données entre le niveau de stockage SSD et le niveau de stockage du pool de capacité.
-* *Afficher la commande de montage* : obtenir le point de montage d’un volume afin de monter le volume en tant que partage CIFS ou sur un client NFS.
-* *règles d'export NFS* : contrôlent quels clients NFS peuvent accéder à un volume et de quel type d'accès ils disposent.
-* *Partages SMB/CIFS*: créez, modifiez et supprimez des partages SMB/CIFS, et contrôlez quels utilisateurs et groupes peuvent y accéder.
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html["Apprenez à gérer les paramètres de volume"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html["Découvrez comment gérer la capacité des volumes"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html["Découvrez comment modifier la stratégie de hiérarchisation"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["Apprenez à afficher la commande mount"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html["Découvrez comment gérer les règles d'export NFS"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html["Découvrez comment gérer les partages SMB/CIFS"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html["Paramètres du volume"]: modifier le workload, gérer les points de montage (chemins de jonction), modifier les étiquettes de volume et activer ou désactiver l'efficacité du stockage.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html["Capacité du volume"]: augmenter ou diminuer la taille provisionnée d'un volume, ou activer l'extension automatique du volume pour qu'il s'agrandisse automatiquement jusqu'à une taille maximale.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html["politique de hiérarchisation"]: modifier la politique de hiérarchisation qui déplace les données entre le niveau de stockage SSD et le niveau de stockage du pool de capacité.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["Afficher la commande de montage"]: obtenir le point de montage d'un volume pour monter le volume en tant que partage CIFS ou sur un client NFS.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html["règles d'export NFS"]: contrôler quels clients NFS peuvent accéder à un volume et quels sont leurs droits d'accès.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html["Partages SMB/CIFS"]: créer, modifier et supprimer des partages SMB/CIFS, et contrôler quels utilisateurs et groupes peuvent y accéder.
 
 
 
@@ -240,12 +234,9 @@ Vous pouvez désormais gérer les paramètres suivants pour les volumes OCI NSS 
 
 Vous pouvez désormais protéger vos volumes OCI NSS en leur attribuant une stratégie de snapshot ou en clonant un volume dans Workload Factory.
 
-* *Politique de snapshot* : attribuez une politique de snapshot à un volume, ou supprimez-la.
-* *Clonage de volume* : clonez un volume pour en créer une copie en lecture/écriture à des fins de test, sans donner aux utilisateurs accès aux données de production.
-* *Fractionnement de clones*: séparez un volume cloné de son volume parent lorsque vous souhaitez que le clone devienne un volume indépendant.
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Découvrez comment attribuer une stratégie de snapshot"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["Apprenez à cloner un volume"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["Découvrez comment scinder un volume cloné"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Stratégie de snapshot"]: attribuer une stratégie de snapshot à un volume, ou la supprimer.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["Clonage de volume"]: cloner un volume pour en créer une copie en lecture/écriture à des fins de test, sans donner aux utilisateurs l’accès aux données de production.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["Scission de clone"]: Séparez un volume cloné de son volume parent lorsque vous souhaitez que le clone devienne un volume indépendant.
 
 
 
