@@ -118,4 +118,5 @@ Vous pouvez désormais protéger vos volumes OCI NSS en leur attribuant une stra
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Stratégie de snapshot"]: attribuer une stratégie de snapshot à un volume, ou la supprimer.
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["Clonage de volume"]: cloner un volume pour en créer une copie en lecture/écriture à des fins de test, sans donner aux utilisateurs l’accès aux données de production.
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["Scission de clone"]: Séparez un volume cloné de son volume parent lorsque vous souhaitez que le clone devienne un volume indépendant.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/ransomware-protection.html["Protection contre les ransomwares"] : activez NetApp Autonomous Ransomware Protection with AI (ARP/AI) pour détecter une activité anormale du volume, valider les attaques suspectées et récupérer les données à partir d'instantanés.
 
